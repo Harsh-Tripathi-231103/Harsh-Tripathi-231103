@@ -91,10 +91,12 @@ An AI outreach agent for personalized multi-channel campaigns, localized scripts
 
 ## GitHub Snapshot
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Harsh-Tripathi-231103&show_icons=true&hide_border=true" alt="Harsh Tripathi GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-Tripathi-231103&layout=compact&hide_border=true" alt="Harsh Tripathi top languages" />
-</p>
+| Signal | Where to Look |
+|---|---|
+| Backend + AI architecture | [Secure AI Platform API](https://github.com/Harsh-Tripathi-231103/AI-platform-Security-API) |
+| AI agents + cloud integration | [Data Agent](https://github.com/Harsh-Tripathi-231103/Data_agent) |
+| RAG + retrieval workflows | [RAG-Based Chatbot](https://github.com/Harsh-Tripathi-231103/RAG-Based-Chatbot) |
+| SQL + developer tooling | [SQL Query Visualizer](https://github.com/Harsh-Tripathi-231103/SQL-QUERY-VISUALIZER) |
 
 ## Recruiter Notes
 
