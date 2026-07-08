@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Harsh-Tripathi-231103">GitHub</a>
+  <a href="https://github.com/Harsh-Tripathi-231103">GitHub</a> |
+  <a href="https://www.linkedin.com/in/harshtripathi2003">LinkedIn</a>
 </p>
 
 <p align="center">
@@ -68,11 +69,11 @@ A CRM-style application with business workflows, data management, and user-facin
 
 **Why it matters:** shows practical full-stack product thinking while keeping backend and data flows at the center.
 
-### [Voice Command AI Agent](https://github.com/Harsh-Tripathi-231103/Voice-command-ai-agent)
+### [Outreach Agent](https://github.com/Harsh-Tripathi-231103/Outreach-agent)
 
-An AI agent experiment around voice-driven interaction and automation.
+An AI outreach agent for personalized multi-channel campaigns, localized scripts, and enrollment workflows.
 
-**Why it matters:** shows curiosity around multimodal AI workflows and human-friendly automation interfaces.
+**Why it matters:** shows applied AI automation, campaign orchestration, and workflow design for real-world communication use cases.
 
 ## Engineering Style
 
